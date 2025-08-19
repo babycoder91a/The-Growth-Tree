@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Provider Enrollment Growth</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f9ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .apple-container {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .apple-shape {
+            width: 200px;
+            height: 220px;
+            background: linear-gradient(145deg, #4b90ff, #2673e6);
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            box-shadow: 
+                0 10px 20px rgba(37, 115, 230, 0.2),
+                inset 0 -8px 12px rgba(37, 115, 230, 0.4);
+            position: relative;
+            animation: float 4s ease-in-out infinite;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+            color: white;
+            text-align: center;
+        }
+        
+        .apple-shape::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 10px;
+            height: 15px;
+            background-color: #1a5cb8;
+            border-radius: 5px;
+        }
+        
+        .apple-shape::after {
+            content: '';
+            position: absolute;
+            top: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 30px;
+            height: 4px;
+            background-color: #84b5ff;
+            border-radius: 2px;
+        }
+        
+        .apple-data {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 10px;
+            backdrop-filter: blur(4px);
+            width: 90%;
+        }
+        
+        .title {
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #e6f0ff;
+        }
+        
+        .growth-item {
+            display: flex;
+            justify-content: space-between;
+            margin: 8px 0;
+            font-size: 14px;
+        }
+        
+        .year {
+            color: #c4dbff;
+        }
+        
+        .percentage {
+            font-weight: 600;
+            color: white;
+        }
+        
+        .year-2021 .percentage { color: #a8ceff; }
+        .year-2022 .percentage { color: #7eb6ff; }
+        .year-2023 .percentage { color: #4b90ff; }
+        
+        .apple-leaf {
+            position: absolute;
+            top: -40px;
+            left: 50%;
+            width: 40px;
+            height: 30px;
+            background-color: #a8ceff;
+            border-radius: 50% 0 50% 0;
+            transform: rotate(-20deg);
+            box-shadow: 2px -2px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .apple-shape:hover {
+            animation: float 2s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="apple-container">
+        <div class="apple-leaf"></div>
+        <div class="apple-shape">
+            <div class="title">Enrollment Growth</div>
+            <div class="apple-data">
+                <div class="growth-item year-2021">
+                    <span class="year">2021-2022</span>
+                    <span class="percentage">+50%</span>
+                </div>
+                <div class="growth-item year-2022">
+                    <span class="year">2022-2023</span>
+                    <span class="percentage">+16%</span>
+                </div>
+                </div>
+                <div class="growth-item year-2023">
+                    <span class="year">2023-2024</span>
+                    <span class="percentage">+23%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
